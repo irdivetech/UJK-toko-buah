@@ -10,7 +10,7 @@ $daftarBuah = $stmt->fetchAll(PDO::FETCH_ASSOC);
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>KebunSegar | Katalog Buah</title>
+    <title>BuahSegar | Katalog Buah</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
@@ -18,7 +18,7 @@ $daftarBuah = $stmt->fetchAll(PDO::FETCH_ASSOC);
 <body>
     <nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top">
         <div class="container py-2">
-            <a class="navbar-brand fw-bold brand" href="index.php"><span class="brand-mark"></span> Kebun<span>Segar</span></a>
+            <a class="navbar-brand fw-bold brand"><span class="brand-mark"></span> Buah<span>Segar</span></a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarUtama" aria-controls="navbarUtama" aria-expanded="false" aria-label="Buka navigasi">
                 <span class="navbar-toggler-icon"></span>
             </button>
@@ -66,7 +66,6 @@ $daftarBuah = $stmt->fetchAll(PDO::FETCH_ASSOC);
                     <span class="eyebrow">PILIHAN HARI INI</span>
                     <h2 class="section-title mt-2 mb-0">Katalog Buah</h2>
                 </div>
-                <!-- <p class="text-secondary mb-1">Menampilkan <?php echo count($daftarBuah); ?> produk</p> -->
             </div>
 
             <?php if (count($daftarBuah) > 0): ?>
@@ -100,7 +99,7 @@ $daftarBuah = $stmt->fetchAll(PDO::FETCH_ASSOC);
 
     <footer class="site-footer py-4 mt-4">
         <div class="container text-center">
-            <p class="mb-0">© <?php echo date('Y'); ?> KebunSegar. Katalog buah sederhana.</p>
+            <p class="mb-0">© <?php echo date('Y'); ?> Dilfan Najib. Katalog buah sederhana.</p>
         </div>
     </footer>
 

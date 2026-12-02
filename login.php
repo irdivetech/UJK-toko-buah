@@ -27,6 +27,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 ?>
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -34,15 +35,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
+
 <body class="login-page">
     <main class="container min-vh-100 d-flex align-items-center justify-content-center py-5">
         <div class="w-100" style="max-width: 440px;">
-            <!-- <a class="navbar-brand fw-bold brand d-block text-center mb-4" href="index.php"><span class="brand-mark">🍊</span> Kebun<span>Segar</span></a> -->
             <section class="card login-card border-0">
                 <div class="card-body p-4 p-md-5">
-                    <!-- <div class="login-icon mx-auto mb-3">🔐</div> -->
                     <div class="text-center mb-4">
-                        <!-- <span class="eyebrow">AREA PENGELOLA</span> -->
                         <h1 class="h2 fw-bold mt-2 mb-2">Login Admin</h1>
                         <p class="text-secondary mb-0">Masuk untuk mengelola katalog buah.</p>
                     </div>
@@ -70,4 +69,5 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         </div>
     </main>
 </body>
+
 </html>
